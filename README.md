@@ -1,16 +1,15 @@
-# Peter Ngaba Portfolio Site
+# Peter Ngaba
 
-Static GitHub Pages portfolio site.
+Source for [peterngabarepo.github.io](https://peterngabarepo.github.io/), a static HTML and CSS site about my work in quantitative finance and data analysis.
 
-## Local Preview
+## Preview locally
 
-Open `index.html` in a browser, or serve the folder with any static file server.
+```bash
+python3 -m http.server
+```
 
-## Public Content Gate
+Then open <http://localhost:8000>.
 
-Do not publish additional content until:
+## Add a project link
 
-- Featured project links are reviewed and approved.
-- Sensitive/private projects are excluded or redacted.
-- GitHub repos are cleaned and validated.
-- Peter approves the final public-facing copy.
+Projects that are not public yet show "Code coming soon". When a repository becomes public, find its `enable when public` comment in `index.html`, uncomment the link, and delete the "Code coming soon" line below it.

@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Peter Ngaba | Software Engineer & AI/IP Technical Analyst</title>
+    <title>Peter Ngaba | Quantitative Finance &amp; Data Analysis</title>
     <meta
       name="description"
-      content="Peter Ngaba portfolio: software engineering, systems coursework, AI/IP analysis, and automation workflows."
+      content="Peter Ngaba: MS Quantitative Finance student at Temple Fox and former USPTO AI Patent Examiner. Projects in options pricing, return analytics, and yield curves."
     >
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -15,7 +15,7 @@
       <a class="brand" href="#top">Peter Ngaba</a>
       <nav aria-label="Primary navigation">
         <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
+        <a href="#experience">Background</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -24,23 +24,25 @@
     <main id="top">
       <section class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Software Engineering • AI/IP Analysis • Automation</p>
-          <h1>Technical builder with systems fundamentals and AI patent examination experience.</h1>
+          <p class="eyebrow">Quantitative Finance • Data Analysis</p>
+          <h1>MS Quantitative Finance @ Temple Fox | Former USPTO AI Patent Examiner | Python, SQL, MATLAB</h1>
           <p class="lede">
-            I combine computer science fundamentals, low-level systems coursework, and professional AI/IP analysis to understand technical systems from implementation through invention-level reasoning.
+            I price options, analyze market data, and test models against simple baselines. My background combines graduate quantitative finance, computer science, and AI patent examination.
           </p>
           <div class="actions">
-            <a class="button primary" href="#work">View selected work</a>
+            <a class="button primary" href="#work">View projects</a>
             <a class="button secondary" href="#contact">Contact</a>
           </div>
         </div>
         <figure class="profile-panel">
           <img
             src="https://avatars.githubusercontent.com/u/80004636?v=4"
-            alt="Peter Ngaba GitHub profile avatar"
+            alt="Peter Ngaba"
+            width="460"
+            height="460"
           >
           <figcaption>
-            Featured links point only to cleaned, approved public repos.
+            Temple Fox MS Quantitative Finance, GPA 3.96, expected May 2028
           </figcaption>
         </figure>
       </section>
@@ -48,211 +50,225 @@
       <section id="work" class="section">
         <div class="section-heading">
           <p class="eyebrow">Selected Work</p>
-          <h2>Cleaned projects prepared for employer-facing presentation</h2>
+          <h2>Projects in pricing, market data, and computing</h2>
         </div>
         <div class="project-grid">
           <article class="project-card">
+            <h3>Options Pricing Toolkit</h3>
+            <p>
+              A Black-Scholes library written in MATLAB and Python.
+            </p>
+            <dl class="case-study">
+              <div>
+                <dt>Goal</dt>
+                <dd>Price options, measure their sensitivities, and value path-dependent contracts.</dd>
+              </div>
+              <div>
+                <dt>Built</dt>
+                <dd>Black-Scholes prices, the Greeks, an implied volatility solver, and Monte Carlo pricing, including Asian options.</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>MATLAB, Python</dd>
+              </div>
+            </dl>
+            <div class="project-actions">
+              <!-- enable when public: <a class="project-link" href="https://github.com/PeterNgabaRepo/options-pricing-toolkit">View Options Pricing Toolkit on GitHub</a> -->
+              <span class="status">Code coming soon</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>S&amp;P 100 Return Analytics</h3>
+            <p>
+              Risk and return analysis of 99 large US stocks.
+            </p>
+            <dl class="case-study">
+              <div>
+                <dt>Goal</dt>
+                <dd>Compare how large US stocks performed, how risky they were, and how closely they moved together.</dd>
+              </div>
+              <div>
+                <dt>Built</dt>
+                <dd>An analysis of five years of daily returns covering return, risk, and correlations.</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>Python</dd>
+              </div>
+            </dl>
+            <div class="project-actions">
+              <!-- enable when public: <a class="project-link" href="https://github.com/PeterNgabaRepo/sp100-return-analytics">View S&amp;P 100 Return Analytics on GitHub</a> -->
+              <span class="status">Code coming soon</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Yield Curve Splines</h3>
+            <p>
+              McCulloch cubic spline basis functions for fitting yield curves. Team project with Dongwei Zhang and Reina Cadena.
+            </p>
+            <dl class="case-study">
+              <div>
+                <dt>Goal</dt>
+                <dd>Describe a smooth yield curve using a small set of basis functions.</dd>
+              </div>
+              <div>
+                <dt>Built</dt>
+                <dd>A MATLAB implementation of the McCulloch cubic spline basis.</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>MATLAB</dd>
+              </div>
+            </dl>
+            <div class="project-actions">
+              <!-- enable when public: <a class="project-link" href="https://github.com/PeterNgabaRepo/yield-curve-splines">View Yield Curve Splines on GitHub</a> -->
+              <span class="status">Code coming soon</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Next-Day Market Prediction</h3>
+            <p>
+              Machine learning notebooks for the S&amp;P 500, Dow Jones, Bitcoin, and GBP/USD.
+            </p>
+            <dl class="case-study">
+              <div>
+                <dt>Goal</dt>
+                <dd>Test whether a model can beat the simplest forecast: tomorrow’s close equals today’s.</dd>
+              </div>
+              <div>
+                <dt>Built</dt>
+                <dd>Linear regression, support vector regression, and XGBoost with a chronological split and a naive baseline.</dd>
+              </div>
+              <div>
+                <dt>Tools</dt>
+                <dd>Python, pandas, scikit-learn, XGBoost</dd>
+              </div>
+            </dl>
+            <div class="project-actions">
+              <!-- enable when public: <a class="project-link" href="https://github.com/PeterNgabaRepo/math499-market-prediction">View Next-Day Market Prediction on GitHub</a> -->
+              <span class="status">Code coming soon</span>
+            </div>
+          </article>
+          <article class="project-card">
             <h3>Operating Systems Circular Buffer</h3>
             <p>
-              NASA-inspired CS421 coursework implementing circular buffers, producer/consumer synchronization, semaphores, monitor-style condition variables, and user/kernel variants.
+              Operating systems coursework on sharing a fixed-size buffer safely.
             </p>
             <dl class="case-study">
               <div>
-                <dt>Problem</dt>
-                <dd>Coordinate bounded-buffer reads and writes without corrupting shared state.</dd>
+                <dt>Goal</dt>
+                <dd>Coordinate reads and writes without corrupting shared data.</dd>
               </div>
               <div>
                 <dt>Built</dt>
-                <dd>C buffer APIs, semaphore coordination, monitor-style synchronization, and user-space variants.</dd>
+                <dd>Circular buffers in C with semaphores, condition variables, and user-space and kernel variants.</dd>
               </div>
               <div>
-                <dt>Proof</dt>
-                <dd>Static validation and local compile checks pass; runtime proof remains an external sandbox gate.</dd>
-              </div>
-              <div>
-                <dt>Relevance</dt>
-                <dd>Shows systems reasoning, concurrency fundamentals, and low-level debugging discipline.</dd>
+                <dt>Tools</dt>
+                <dd>C</dd>
               </div>
             </dl>
             <div class="project-actions">
-              <a class="project-link" href="https://github.com/PeterNgabaRepo/operating-systems-circular-buffer">View public repo</a>
-              <span class="status">Status: public repo live</span>
+              <a class="project-link" href="https://github.com/PeterNgabaRepo/operating-systems-circular-buffer">View Operating Systems Circular Buffer on GitHub</a>
             </div>
           </article>
-
           <article class="project-card">
-            <h3>MATH 499 Market Prediction</h3>
+            <h3>AI Coursework</h3>
             <p>
-              Cleaned applied ML notebook candidate covering market-prediction workflows across SPX, BTC, US30, and GBP/USD-style notebooks with pandas, scikit-learn, XGBoost, matplotlib, and seaborn.
+              Selected projects in classification, search, and game-playing.
             </p>
             <dl class="case-study">
               <div>
-                <dt>Problem</dt>
-                <dd>Compare market-price prediction workflows while keeping coursework context, data handling, and model claims honest.</dd>
+                <dt>Goal</dt>
+                <dd>Apply classic AI methods to classification, search, and two-player games.</dd>
               </div>
               <div>
                 <dt>Built</dt>
-                <dd>Sanitized notebook packet with selected finance/time-series notebooks, output cleanup, dependency notes, and validation.</dd>
+                <dd>Naive Bayes sentiment classification, SVM digit classification, graph search, and minimax with alpha-beta pruning.</dd>
               </div>
               <div>
-                <dt>Proof</dt>
-                <dd>Notebook validation passes after clearing outputs, execution counts, hard-coded credentials, reference PDFs, and local clutter.</dd>
-              </div>
-              <div>
-                <dt>Relevance</dt>
-                <dd>Shows applied ML workflow, quantitative reasoning, and public-safe cleanup discipline.</dd>
+                <dt>Tools</dt>
+                <dd>Python</dd>
               </div>
             </dl>
             <div class="project-actions">
-              <a class="project-link" href="https://github.com/PeterNgabaRepo/math499-market-prediction">View public repo</a>
-              <span class="status">Status: public repo live</span>
+              <a class="project-link" href="https://github.com/PeterNgabaRepo/ai-coursework-selected">View AI Coursework on GitHub</a>
             </div>
-          </article>
-
-          <article class="project-card">
-            <h3>AI Coursework Fundamentals</h3>
-            <p>
-              Cleaned CMSC 471 candidate covering Naive Bayes sentiment classification, SVM digit classification, minimax with alpha-beta pruning, and graph search.
-            </p>
-            <dl class="case-study">
-              <div>
-                <dt>Problem</dt>
-                <dd>Apply classic AI techniques to classification, search, and adversarial decision problems.</dd>
-              </div>
-              <div>
-                <dt>Built</dt>
-                <dd>Notebook and script packet covering Naive Bayes, SVMs, graph search, minimax, and alpha-beta pruning.</dd>
-              </div>
-              <div>
-                <dt>Proof</dt>
-                <dd>Minimax, search, and notebook-structure validators pass after sanitizing local environment paths.</dd>
-              </div>
-              <div>
-                <dt>Relevance</dt>
-                <dd>Connects software implementation with AI/IP technical analysis and model-level reasoning.</dd>
-              </div>
-            </dl>
-            <div class="project-actions">
-              <a class="project-link" href="https://github.com/PeterNgabaRepo/ai-coursework-selected">View public repo</a>
-              <span class="status">Status: public repo live</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <h3>Low-Level Encryption Coursework</h3>
-            <p>
-              CMSC 313 assembly/C coursework covering x86-64 routines, C linkage, manual string handling, and menu-driven shift/jump encryption operations.
-            </p>
-            <dl class="case-study">
-              <div>
-                <dt>Problem</dt>
-                <dd>Implement string transformation routines close to the machine with C and assembly interop.</dd>
-              </div>
-              <div>
-                <dt>Built</dt>
-                <dd>NASM routines, C helper functions, and the original assignment makefile preserved under review.</dd>
-              </div>
-              <div>
-                <dt>Proof</dt>
-                <dd>Static checks and NASM dependency checks pass; full executable proof is Linux x86-64 gated.</dd>
-              </div>
-              <div>
-                <dt>Relevance</dt>
-                <dd>Demonstrates register-level reasoning, build discipline, and honest environment boundaries.</dd>
-              </div>
-            </dl>
-            <span class="status">Status: environment validation gate</span>
-          </article>
-
-          <article class="project-card">
-            <h3>Automation Workflow Systems</h3>
-            <p>
-              Cleaned Codex migration workflow candidate with reusable context bootstrap, chat handoff templates, privacy gates, and validation for public-safe workflow packets.
-            </p>
-            <dl class="case-study">
-              <div>
-                <dt>Problem</dt>
-                <dd>Make agentic project work recoverable across chats, machines, and approval-gated workflows.</dd>
-              </div>
-              <div>
-                <dt>Built</dt>
-                <dd>Bootstrap templates, handoff templates, privacy boundaries, and validation for public-safe packets.</dd>
-              </div>
-              <div>
-                <dt>Proof</dt>
-                <dd>Workflow packet validator passes with private source material excluded from the candidate.</dd>
-              </div>
-              <div>
-                <dt>Relevance</dt>
-                <dd>Shows automation judgment, operational tooling, and practical AI-assisted engineering workflow design.</dd>
-              </div>
-            </dl>
-            <span class="status">Status: publication review gate</span>
           </article>
         </div>
       </section>
 
       <section id="experience" class="section split">
         <div>
-          <p class="eyebrow">Experience</p>
-          <h2>AI patent examination plus software engineering foundations</h2>
+          <p class="eyebrow">Background</p>
+          <h2>Quantitative finance, built on computer science and AI patent examination</h2>
         </div>
         <div class="text-stack">
-          <p>
-            One year of AI patent examiner experience strengthened my ability to read complex technical systems, compare implementations, analyze novelty, and explain technical reasoning clearly.
-          </p>
-          <p>
-            My software background includes operating systems, algorithms, machine learning coursework, C/C++, Python, Java, web applications, and automation workflows.
-          </p>
+          <div>
+            <h3>MS Quantitative Finance, Temple University Fox School of Business</h3>
+            <p>GPA 3.96. Expected May 2028.</p>
+          </div>
+          <div>
+            <h3>AI Patent Examiner (former), USPTO</h3>
+            <p>Examined AI patent applications: reading complex technical systems, comparing inventions, and explaining the reasoning in writing. Received the USPTO Pendency Award.</p>
+          </div>
+          <div>
+            <h3>BS Computer Science, Mathematics minor, UMBC</h3>
+            <p>December 2022. Founded the UMBC Algorithmic Trading Club.</p>
+          </div>
+          <div>
+            <h3>CompTIA Data+</h3>
+            <p>Data analytics certification.</p>
+          </div>
         </div>
       </section>
 
       <section id="roles" class="section">
         <div class="section-heading">
           <p class="eyebrow">Role Fit</p>
-          <h2>Best aligned with engineering roles that value implementation and technical judgment</h2>
+          <h2>Where I can contribute</h2>
         </div>
         <div class="role-list">
           <div>
-            <h3>Software Engineering</h3>
-            <p>Early-career SWE roles where C/C++, Python, Java, algorithms, debugging, and project cleanup matter.</p>
+            <h3>Quantitative Analysis</h3>
+            <p>Pricing, volatility, and simulation work in Python and MATLAB.</p>
           </div>
           <div>
-            <h3>Systems and Infrastructure</h3>
-            <p>Systems-adjacent roles involving concurrency, memory-aware reasoning, build validation, and low-level code reading.</p>
+            <h3>Data Analysis</h3>
+            <p>Turning raw data into clear summaries with Python, SQL, and Excel.</p>
           </div>
           <div>
-            <h3>AI/IP Technical Analysis</h3>
-            <p>Roles that combine AI fundamentals, patent examination experience, technical reading, and precise written reasoning.</p>
+            <h3>Risk and Model Testing</h3>
+            <p>Measuring risk and correlation, and checking whether a model beats a simple baseline.</p>
           </div>
           <div>
-            <h3>Automation and QA</h3>
-            <p>Internal-tools, workflow automation, and validation-heavy roles where repeatable checks and approval gates are useful.</p>
+            <h3>AI and Technical Analysis</h3>
+            <p>Evaluating AI systems and explaining technical findings in precise writing.</p>
           </div>
         </div>
       </section>
 
       <section id="skills" class="section">
         <div class="section-heading">
-          <p class="eyebrow">Technical Strengths</p>
-          <h2>Balanced between code, systems reasoning, and technical explanation</h2>
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and methods</h2>
         </div>
         <div class="skills-grid">
           <div>
-            <h3>Engineering</h3>
-            <p>C/C++, Python, Java, data structures, algorithms, build/test cleanup, and debugging.</p>
+            <h3>Languages and Tools</h3>
+            <p>Python, SQL, MATLAB, Excel, and C++.</p>
           </div>
           <div>
-            <h3>Systems</h3>
-            <p>Operating systems concepts, concurrency, producer/consumer workflows, semaphores, and memory-aware reasoning.</p>
+            <h3>Quantitative Finance</h3>
+            <p>Black-Scholes, Greeks, implied volatility, Monte Carlo simulation, and yield curve splines.</p>
           </div>
           <div>
-            <h3>AI/IP</h3>
-            <p>AI patent analysis, technical claim reading, invention comparison, and concise technical communication.</p>
+            <h3>Data and Machine Learning</h3>
+            <p>pandas, scikit-learn, XGBoost, regression, and time-ordered model testing.</p>
           </div>
           <div>
-            <h3>Automation</h3>
-            <p>Workflow scripts, validation gates, structured logs, and practical tools for repeatable operational work.</p>
+            <h3>Computer Science</h3>
+            <p>Algorithms, data structures, operating systems, and concurrency.</p>
           </div>
         </div>
       </section>
@@ -260,10 +276,10 @@
 
     <footer id="contact" class="footer">
       <div>
-        <h2>Open to software, AI/IP, automation, and technical analyst roles.</h2>
+        <h2>Open to quantitative finance and data analyst roles.</h2>
         <div class="contact-grid">
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/pete-ngaba-aiml">linkedin.com/in/pete-ngaba-aiml</a></p>
           <p>GitHub: <a href="https://github.com/PeterNgabaRepo">github.com/PeterNgabaRepo</a></p>
-          <p>Resume and direct contact links are review-gated until Peter approves the final public version.</p>
         </div>
       </div>
     </footer>
